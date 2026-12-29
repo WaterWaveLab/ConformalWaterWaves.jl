@@ -1,0 +1,1306 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.690617 238.07952" role="img" aria-label="Agreement between deep ConformalEuler and Dyachenko variables alongside Faraday Mathieu stability tongues." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="dyachenko_faraday-figure_1">
+  <g id="dyachenko_faraday-patch_1">
+   <path d="M 0 238.07952  L 439.690617 238.07952  L 439.690617 -0  L 0 -0  L 0 238.07952  z " fill="none" />
+  </g>
+  <g id="dyachenko_faraday-axes_1">
+   <g id="dyachenko_faraday-patch_2">
+    <path d="M 44.326328 202.870223  L 200.357613 202.870223  L 200.357613 56.827656  L 44.326328 56.827656  L 44.326328 202.870223  z " fill="none" />
+   </g>
+   <g id="dyachenko_faraday-matplotlib.axis_1">
+    <g id="dyachenko_faraday-xtick_1">
+     <g id="dyachenko_faraday-line2d_1">
+      <defs>
+       <path id="dyachenko_faraday-m43f5d98863" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#dyachenko_faraday-m43f5d98863" x="103.677941" y="202.870223" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_1">
+
+      <g transform="translate(101.445441 216.000926) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="dyachenko_faraday-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-xtick_2">
+     <g id="dyachenko_faraday-line2d_2">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m43f5d98863" x="163.402835" y="202.870223" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_2">
+
+      <g transform="translate(161.170335 216.000926) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="dyachenko_faraday-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-text_3">
+
+     <g transform="translate(101.830877 229.553192) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="dyachenko_faraday-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-54" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-69" transform="translate(59.699997 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6d" transform="translate(86.799988 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(165.799973 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(210.499969 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-74" transform="translate(235.499954 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(267.099945 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-28" transform="translate(292.09993 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-73" transform="translate(321.899918 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-29" transform="translate(360.899902 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="dyachenko_faraday-matplotlib.axis_2">
+    <g id="dyachenko_faraday-ytick_1">
+     <g id="dyachenko_faraday-line2d_3">
+      <defs>
+       <path id="dyachenko_faraday-m67734dca16" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="44.326328" y="196.231925" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_4">
+
+      <g transform="translate(18.826328 199.547276) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="dyachenko_faraday-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="dyachenko_faraday-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="dyachenko_faraday-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="dyachenko_faraday-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(0 0.06875)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(46.499985 0.06875)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2212" transform="translate(93.75411 30.234375) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(132.254099 30.234375) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-36" transform="translate(164.804089 30.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_2">
+     <g id="dyachenko_faraday-line2d_4">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="44.326328" y="175.621198" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_5">
+
+      <g transform="translate(18.826328 178.936549) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="dyachenko_faraday-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(0 0.06875)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(46.499985 0.06875)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2212" transform="translate(93.75411 30.234375) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(132.254099 30.234375) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-35" transform="translate(164.804089 30.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_3">
+     <g id="dyachenko_faraday-line2d_5">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="44.326328" y="155.010471" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_6">
+
+      <g transform="translate(18.826328 158.325822) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-34" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_4">
+     <g id="dyachenko_faraday-line2d_6">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="44.326328" y="134.399744" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_7">
+
+      <g transform="translate(18.826328 137.715095) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="dyachenko_faraday-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-33" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_5">
+     <g id="dyachenko_faraday-line2d_7">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="44.326328" y="113.789017" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_8">
+
+      <g transform="translate(18.826328 117.104369) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-32" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_6">
+     <g id="dyachenko_faraday-line2d_8">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="44.326328" y="93.17829" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_9">
+
+      <g transform="translate(18.826328 96.493642) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(0 0.276563)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(46.499985 0.276563)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2212" transform="translate(93.75411 30.442188) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(132.254099 30.442188) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(164.804089 30.442188) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_7">
+     <g id="dyachenko_faraday-line2d_9">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="44.326328" y="72.567563" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_10">
+
+      <g transform="translate(18.826328 75.882915) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_8">
+     <g id="dyachenko_faraday-line2d_10">
+      <defs>
+       <path id="dyachenko_faraday-m6d8d94f40b" d="M 0 0  L -1.8 0  " stroke-width="0.5" />
+      </defs>
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="202.436372" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_9">
+     <g id="dyachenko_faraday-line2d_11">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="200.804389" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_10">
+     <g id="dyachenko_faraday-line2d_12">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="199.424567" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_11">
+     <g id="dyachenko_faraday-line2d_13">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="198.22931" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_12">
+     <g id="dyachenko_faraday-line2d_14">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="197.17502" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_13">
+     <g id="dyachenko_faraday-line2d_15">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="190.027478" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_14">
+     <g id="dyachenko_faraday-line2d_16">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="186.398109" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_15">
+     <g id="dyachenko_faraday-line2d_17">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="183.823031" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_16">
+     <g id="dyachenko_faraday-line2d_18">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="181.825645" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_17">
+     <g id="dyachenko_faraday-line2d_19">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="180.193662" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_18">
+     <g id="dyachenko_faraday-line2d_20">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="178.81384" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_19">
+     <g id="dyachenko_faraday-line2d_21">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="177.618584" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_20">
+     <g id="dyachenko_faraday-line2d_22">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="176.564293" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_21">
+     <g id="dyachenko_faraday-line2d_23">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="169.416751" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_22">
+     <g id="dyachenko_faraday-line2d_24">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="165.787382" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_23">
+     <g id="dyachenko_faraday-line2d_25">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="163.212304" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_24">
+     <g id="dyachenko_faraday-line2d_26">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="161.214918" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_25">
+     <g id="dyachenko_faraday-line2d_27">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="159.582935" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_26">
+     <g id="dyachenko_faraday-line2d_28">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="158.203113" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_27">
+     <g id="dyachenko_faraday-line2d_29">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="157.007857" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_28">
+     <g id="dyachenko_faraday-line2d_30">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="155.953566" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_29">
+     <g id="dyachenko_faraday-line2d_31">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="148.806024" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_30">
+     <g id="dyachenko_faraday-line2d_32">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="145.176655" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_31">
+     <g id="dyachenko_faraday-line2d_33">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="142.601577" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_32">
+     <g id="dyachenko_faraday-line2d_34">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="140.604191" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_33">
+     <g id="dyachenko_faraday-line2d_35">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="138.972208" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_34">
+     <g id="dyachenko_faraday-line2d_36">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="137.592386" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_35">
+     <g id="dyachenko_faraday-line2d_37">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="136.39713" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_36">
+     <g id="dyachenko_faraday-line2d_38">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="135.342839" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_37">
+     <g id="dyachenko_faraday-line2d_39">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="128.195297" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_38">
+     <g id="dyachenko_faraday-line2d_40">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="124.565928" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_39">
+     <g id="dyachenko_faraday-line2d_41">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="121.99085" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_40">
+     <g id="dyachenko_faraday-line2d_42">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="119.993464" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_41">
+     <g id="dyachenko_faraday-line2d_43">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="118.361481" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_42">
+     <g id="dyachenko_faraday-line2d_44">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="116.981659" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_43">
+     <g id="dyachenko_faraday-line2d_45">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="115.786403" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_44">
+     <g id="dyachenko_faraday-line2d_46">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="114.732112" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_45">
+     <g id="dyachenko_faraday-line2d_47">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="107.58457" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_46">
+     <g id="dyachenko_faraday-line2d_48">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="103.955201" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_47">
+     <g id="dyachenko_faraday-line2d_49">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="101.380123" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_48">
+     <g id="dyachenko_faraday-line2d_50">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="99.382737" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_49">
+     <g id="dyachenko_faraday-line2d_51">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="97.750754" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_50">
+     <g id="dyachenko_faraday-line2d_52">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="96.370932" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_51">
+     <g id="dyachenko_faraday-line2d_53">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="95.175676" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_52">
+     <g id="dyachenko_faraday-line2d_54">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="94.121385" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_53">
+     <g id="dyachenko_faraday-line2d_55">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="86.973843" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_54">
+     <g id="dyachenko_faraday-line2d_56">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="83.344474" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_55">
+     <g id="dyachenko_faraday-line2d_57">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="80.769396" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_56">
+     <g id="dyachenko_faraday-line2d_58">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="78.77201" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_57">
+     <g id="dyachenko_faraday-line2d_59">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="77.140027" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_58">
+     <g id="dyachenko_faraday-line2d_60">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="75.760205" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_59">
+     <g id="dyachenko_faraday-line2d_61">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="74.564949" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_60">
+     <g id="dyachenko_faraday-line2d_62">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="73.510658" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_61">
+     <g id="dyachenko_faraday-line2d_63">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="66.363116" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_62">
+     <g id="dyachenko_faraday-line2d_64">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="62.733747" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_63">
+     <g id="dyachenko_faraday-line2d_65">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="60.158669" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_64">
+     <g id="dyachenko_faraday-line2d_66">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m6d8d94f40b" x="44.326328" y="58.161283" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.5" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-text_11">
+
+     <g transform="translate(12.368672 159.266166) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="dyachenko_faraday-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-52" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(58.699997 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6c" transform="translate(103.399994 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(129.799988 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-74" transform="translate(175.499985 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-69" transform="translate(207.099976 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-76" transform="translate(234.199966 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(283.899963 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(328.59996 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(353.599945 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(398.299942 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(435.499939 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6f" transform="translate(472.699936 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(523.09993 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="dyachenko_faraday-line2d_67">
+    <path d="M 51.418659 175.219209  L 58.884271 165.757148  L 66.349883 158.35732  L 73.815494 141.474979  L 81.281106 105.164227  L 88.746718 84.889681  L 96.212329 72.909799  L 103.677941 68.236596  L 111.143553 66.937186  L 118.609165 66.735753  L 126.074776 66.961915  L 133.540388 68.186812  L 141.006 68.11761  L 148.471611 68.278644  L 155.937223 68.548266  L 163.402835 67.210613  L 170.868447 67.074319  L 178.334058 66.160377  L 185.79967 64.853568  L 193.265282 63.465955  " clip-path="url(#dyachenko_faraday-p19b8970869)" fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+    <defs>
+     <path id="dyachenko_faraday-m22c9f3a957" d="M 0 2  C 0.530406 2 1.03916 1.789267 1.414214 1.414214  C 1.789267 1.03916 2 0.530406 2 0  C 2 -0.530406 1.789267 -1.03916 1.414214 -1.414214  C 1.03916 -1.789267 0.530406 -2 0 -2  C -0.530406 -2 -1.03916 -1.789267 -1.414214 -1.414214  C -1.789267 -1.03916 -2 -0.530406 -2 0  C -2 0.530406 -1.789267 1.03916 -1.414214 1.414214  C -1.03916 1.789267 -0.530406 2 0 2  z " />
+    </defs>
+    <g clip-path="url(#dyachenko_faraday-p19b8970869)">
+     <use xlink:href="#dyachenko_faraday-m22c9f3a957" x="51.418659" y="175.219209" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#dyachenko_faraday-m22c9f3a957" x="81.281106" y="105.164227" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#dyachenko_faraday-m22c9f3a957" x="111.143553" y="66.937186" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#dyachenko_faraday-m22c9f3a957" x="141.006" y="68.11761" fill="#ffffff" stroke="#17365d" />
+     <use xlink:href="#dyachenko_faraday-m22c9f3a957" x="170.868447" y="67.074319" fill="#ffffff" stroke="#17365d" />
+    </g>
+   </g>
+   <g id="dyachenko_faraday-line2d_68">
+    <path d="M 51.418659 190.593038  L 58.884271 190.593038  L 66.349883 180.759221  L 73.815494 190.593038  L 81.281106 190.593038  L 88.746718 178.184143  L 96.212329 174.554774  L 103.677941 180.759221  L 111.143553 190.593038  L 118.609165 190.593038  L 126.074776 180.759221  L 133.540388 180.759221  L 141.006 178.184143  L 148.471611 178.184143  L 155.937223 178.184143  L 163.402835 178.184143  L 170.868447 180.759221  L 178.334058 173.174954  L 185.79967 176.186756  L 193.265282 173.174954  " clip-path="url(#dyachenko_faraday-p19b8970869)" fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+    <defs>
+     <path id="dyachenko_faraday-m11b9f8a405" d="M -2 2  L 2 2  L 2 -2  L -2 -2  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#dyachenko_faraday-p19b8970869)">
+     <use xlink:href="#dyachenko_faraday-m11b9f8a405" x="51.418659" y="190.593038" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#dyachenko_faraday-m11b9f8a405" x="81.281106" y="190.593038" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#dyachenko_faraday-m11b9f8a405" x="111.143553" y="190.593038" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#dyachenko_faraday-m11b9f8a405" x="141.006" y="178.184143" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     <use xlink:href="#dyachenko_faraday-m11b9f8a405" x="170.868447" y="180.759221" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="dyachenko_faraday-line2d_69">
+    <path d="M 51.418659 196.231925  L 58.884271 180.759221  L 66.349883 180.759221  L 73.815494 170.925405  L 81.281106 178.184143  L 88.746718 180.759221  L 96.212329 180.759221  L 103.677941 176.186756  L 111.143553 180.759221  L 118.609165 190.593038  L 126.074776 184.388589  L 133.540388 176.186756  L 141.006 190.593038  L 148.471611 196.231925  L 155.937223 190.593038  L 163.402835 190.593038  L 170.868447 174.554774  L 178.334058 184.388589  L 185.79967 180.759221  L 193.265282 176.186756  " clip-path="url(#dyachenko_faraday-p19b8970869)" fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+    <defs>
+     <path id="dyachenko_faraday-me2a0255450" d="M -0 2.828427  L 2.828427 0  L 0 -2.828427  L -2.828427 -0  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#dyachenko_faraday-p19b8970869)">
+     <use xlink:href="#dyachenko_faraday-me2a0255450" x="51.418659" y="196.231925" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#dyachenko_faraday-me2a0255450" x="81.281106" y="178.184143" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#dyachenko_faraday-me2a0255450" x="111.143553" y="180.759221" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#dyachenko_faraday-me2a0255450" x="141.006" y="190.593038" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     <use xlink:href="#dyachenko_faraday-me2a0255450" x="170.868447" y="174.554774" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="dyachenko_faraday-patch_3">
+    <path d="M 44.326328 202.870223  L 44.326328 56.827656  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="dyachenko_faraday-patch_4">
+    <path d="M 44.326328 202.870223  L 200.357613 202.870223  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="dyachenko_faraday-text_12">
+
+    <g transform="translate(44.326328 12.827656) scale(0.11 -0.11)" fill="#1c1c1c">
+     <defs>
+      <path id="dyachenko_faraday-LinLibertineO-44" d="M 1222 538  L 1222 3610  C 1222 3834 1446 3923 1760 3923  C 3142 3923 3597 2803 3597 1818  C 3597 525 2822 205 1920 205  C 1293 205 1222 333 1222 538  z M 947 4128  C 717 4128 378 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1190 0 1459 -13 2118 -13  C 3021 -13 4211 397 4211 1971  C 4211 3162 3232 4141 2003 4141  C 1549 4141 1197 4128 947 4128  z " transform="scale(0.015625)" />
+      <path id="dyachenko_faraday-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      <path id="dyachenko_faraday-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+      <path id="dyachenko_faraday-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      <path id="dyachenko_faraday-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      <path id="dyachenko_faraday-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="dyachenko_faraday-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+      <path id="dyachenko_faraday-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+      <path id="dyachenko_faraday-LinLibertineO-6b" d="M 550 781  C 550 250 480 224 122 198  C 83 160 83 26 122 -13  C 333 -6 550 0 806 0  C 1030 0 1242 -6 1389 -13  C 1427 26 1427 160 1389 198  C 1126 224 1056 250 1056 781  L 1056 1331  C 1178 1331 1267 1318 1331 1299  C 1402 1254 1459 1197 1536 1094  L 2003 467  C 2189 211 2259 90 2272 19  C 2272 0 2278 -13 2298 -13  C 2426 -6 2566 0 2694 0  C 2893 0 3091 -6 3219 -13  C 3258 26 3258 160 3219 198  C 3002 224 2835 250 2669 467  L 1824 1530  C 1798 1555 1779 1587 1779 1619  C 1779 1645 1779 1658 1805 1683  L 2368 2266  C 2560 2470 2784 2522 3040 2547  C 3078 2586 3078 2720 3040 2758  C 2893 2752 2714 2746 2483 2746  C 2240 2746 2003 2752 1856 2758  C 1818 2720 1818 2586 1856 2547  C 2214 2522 2061 2291 2003 2221  C 1856 2035 1651 1818 1491 1696  C 1344 1587 1171 1510 1056 1498  L 1056 3731  C 1056 4147 1082 4403 1082 4403  C 1082 4448 1056 4467 998 4467  C 838 4403 358 4314 102 4294  C 90 4243 102 4141 141 4102  C 474 4083 550 4115 550 3578  L 550 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-28" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(29.799988 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-29" transform="translate(75.499985 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(105.299973 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-44" transform="translate(130.299957 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(200.399948 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(245.099945 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-70" transform="translate(289.799942 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(341.699936 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-45" transform="translate(366.699921 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-75" transform="translate(422.399918 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-6c" transform="translate(475.499908 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(501.899902 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(546.599899 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(583.799896 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-76" transform="translate(608.799881 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-73" transform="translate(658.499878 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(697.499863 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-44" transform="translate(722.499847 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-79" transform="translate(792.599838 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(844.099823 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-63" transform="translate(889.79982 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-68" transform="translate(932.599808 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(986.399796 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-6e" transform="translate(1031.099792 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-6b" transform="translate(1085.299789 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-6f" transform="translate(1136.499786 0)" />
+    </g>
+   </g>
+   <g id="dyachenko_faraday-legend_1">
+    <g id="dyachenko_faraday-line2d_70">
+     <path d="M 46.886328 32.558231  L 52.646328 32.558231  L 58.406328 32.558231  " fill="none" stroke="#17365d" stroke-width="1.35" stroke-linecap="square" />
+     <g>
+      <use xlink:href="#dyachenko_faraday-m22c9f3a957" x="52.646328" y="32.558231" fill="#ffffff" stroke="#17365d" />
+     </g>
+    </g>
+    <g id="dyachenko_faraday-text_13">
+
+     <g transform="translate(61.286328 34.798231) scale(0.064 -0.064)" fill="#1c1c1c">
+      <defs>
+       <path id="dyachenko_faraday-LinLibertineO-2c" d="M 666 608  C 467 608 326 474 326 294  C 326 90 493 32 608 13  C 730 0 838 -38 838 -186  C 838 -320 608 -614 275 -698  C 275 -762 288 -806 333 -851  C 717 -781 1088 -474 1088 -26  C 1088 358 922 608 666 608  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-3c6" d="M 2982 1395  C 2982 755 2669 224 2022 141  L 2022 1766  C 2022 2413 2189 2560 2432 2560  C 2822 2560 2982 2054 2982 1395  z M 2029 -51  C 2451 -13 3494 269 3494 1517  C 3494 2170 3162 2810 2432 2810  C 2266 2810 2080 2765 1939 2630  C 1696 2381 1651 2131 1651 1664  L 1651 134  C 922 198 762 736 762 1395  C 762 2099 1056 2470 1280 2650  L 1158 2784  C 864 2643 250 2112 250 1453  C 250 576 678 6 1651 -51  C 1651 -845 1581 -1184 1434 -1408  L 1510 -1523  L 1952 -1306  C 2022 -1037 2029 -595 2029 -51  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-56" d="M 2867 3930  C 3341 3898 3341 3725 3206 3379  L 2195 813  L 2163 813  L 1146 3418  C 998 3795 1037 3885 1472 3930  C 1510 3968 1510 4102 1472 4141  C 1216 4134 928 4128 698 4128  C 461 4128 243 4134 32 4141  C -6 4102 0 3968 38 3930  C 390 3898 435 3789 608 3347  L 1875 70  C 1914 -32 1958 -77 2022 -77  C 2093 -77 2138 -26 2176 70  L 3494 3334  C 3616 3635 3725 3885 4128 3930  C 4166 3968 4166 4102 4128 4141  C 3936 4134 3712 4128 3565 4128  C 3418 4128 3130 4134 2867 4141  C 2829 4102 2829 3968 2867 3930  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-2d" d="M 1734 1427  C 1818 1427 1907 1606 1907 1683  C 1907 1747 1882 1811 1818 1811  L 416 1811  C 339 1811 256 1664 256 1549  C 256 1485 294 1427 352 1427  L 1734 1427  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-28" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-79" transform="translate(29.799988 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-2c" transform="translate(81.299973 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(103.299957 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-3c6" transform="translate(128.299942 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-29" transform="translate(187.199936 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(216.999924 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-76" transform="translate(241.999908 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-73" transform="translate(291.699905 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(330.69989 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-28" transform="translate(355.699875 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-52" transform="translate(385.499863 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-2c" transform="translate(444.19986 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(466.199844 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-56" transform="translate(491.199829 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-29" transform="translate(556.399826 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(586.199814 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-79" transform="translate(611.199799 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-2d" transform="translate(662.699783 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-64" transform="translate(696.499771 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-69" transform="translate(747.099762 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-66" transform="translate(774.199753 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-66" transform="translate(805.199738 0)" />
+     </g>
+    </g>
+    <g id="dyachenko_faraday-line2d_71">
+     <path d="M 46.886328 40.801231  L 52.646328 40.801231  L 58.406328 40.801231  " fill="none" stroke-dasharray="6.75,2.7" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#dyachenko_faraday-m11b9f8a405" x="52.646328" y="40.801231" fill="#ffffff" stroke="#8e2a3f" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="dyachenko_faraday-text_14">
+
+     <g transform="translate(61.286328 43.041231) scale(0.064 -0.064)" fill="#1c1c1c">
+      <defs>
+       <path id="dyachenko_faraday-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-53" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-75" transform="translate(48.499985 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(101.599976 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-66" transform="translate(138.799973 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(169.799957 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-63" transform="translate(215.499954 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(258.299942 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(302.999939 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(327.999924 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6e" transform="translate(372.699921 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(426.899918 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(471.599915 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-67" transform="translate(508.799911 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-79" transform="translate(558.799896 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(610.299881 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-64" transform="translate(635.299866 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(685.899857 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-69" transform="translate(723.099854 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-66" transform="translate(750.199844 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-74" transform="translate(781.199829 0)" />
+     </g>
+    </g>
+    <g id="dyachenko_faraday-line2d_72">
+     <path d="M 46.886328 49.044231  L 52.646328 49.044231  L 58.406328 49.044231  " fill="none" stroke-dasharray="2.16,2.16" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.35" />
+     <g>
+      <use xlink:href="#dyachenko_faraday-me2a0255450" x="52.646328" y="49.044231" fill="#ffffff" stroke="#007f86" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="dyachenko_faraday-text_15">
+
+     <g transform="translate(61.286328 51.284231) scale(0.064 -0.064)" fill="#1c1c1c">
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-44" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-79" transform="translate(70.099991 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(121.599976 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-63" transform="translate(167.299973 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-68" transform="translate(210.09996 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(263.899948 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6e" transform="translate(308.599945 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6b" transform="translate(362.799942 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6f" transform="translate(413.999939 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(464.399933 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(489.399918 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6e" transform="translate(534.099915 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(588.299911 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(632.999908 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-67" transform="translate(670.199905 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-79" transform="translate(720.19989 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(771.699875 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-64" transform="translate(796.69986 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(847.29985 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-69" transform="translate(884.499847 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-66" transform="translate(911.599838 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-74" transform="translate(942.599823 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="dyachenko_faraday-axes_2">
+   <g id="dyachenko_faraday-patch_5">
+    <path d="M 237.569421 202.870223  L 393.600705 202.870223  L 393.600705 56.827656  L 237.569421 56.827656  L 237.569421 202.870223  z " fill="none" />
+   </g>
+   <g id="dyachenko_faraday-matplotlib.axis_3">
+    <g id="dyachenko_faraday-xtick_3">
+     <g id="dyachenko_faraday-line2d_73">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m43f5d98863" x="262.534426" y="202.870223" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_16">
+
+      <g transform="translate(260.301926 216.000926) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-xtick_4">
+     <g id="dyachenko_faraday-line2d_74">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m43f5d98863" x="293.740683" y="202.870223" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_17">
+
+      <g transform="translate(291.508183 216.000926) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-xtick_5">
+     <g id="dyachenko_faraday-line2d_75">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m43f5d98863" x="324.94694" y="202.870223" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_18">
+
+      <g transform="translate(322.71444 216.000926) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-xtick_6">
+     <g id="dyachenko_faraday-line2d_76">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m43f5d98863" x="356.153197" y="202.870223" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_19">
+
+      <g transform="translate(353.920697 216.000926) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-xtick_7">
+     <g id="dyachenko_faraday-line2d_77">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m43f5d98863" x="387.359454" y="202.870223" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_20">
+
+      <g transform="translate(385.126954 216.000926) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-35" transform="translate(0 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-text_21">
+
+     <g transform="translate(249.435063 230.51952) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="dyachenko_faraday-LinLibertineO-4d" d="M 4237 742  C 4269 224 4250 218 3834 198  C 3795 160 3795 26 3834 -13  C 4070 -6 4326 0 4518 0  C 4710 0 4998 -6 5216 -13  C 5254 26 5254 160 5216 198  C 4781 218 4755 243 4723 774  L 4531 3469  C 4506 3814 4538 3904 4973 3930  C 5011 3968 5011 4102 4973 4141  L 4134 4128  L 2778 883  C 2752 819 2733 794 2720 794  C 2707 794 2688 826 2669 877  L 1357 4128  L 429 4141  C 390 4102 390 3968 429 3930  C 870 3904 909 3891 864 3411  L 602 774  C 570 390 493 230 128 198  C 90 160 90 26 128 -13  C 320 -6 525 0 678 0  C 832 0 1088 -6 1280 -13  C 1318 26 1318 160 1280 198  C 858 230 819 422 858 787  L 1101 3354  L 1114 3354  L 2438 32  C 2451 -19 2496 -64 2534 -64  C 2573 -64 2598 -19 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineOI-70" d="M 1702 2586  C 1722 2694 1786 2893 1786 2970  C 1786 3078 1722 3142 1517 3142  C 1274 3142 1274 2861 1222 2618  L 1139 2240  C 819 2010 582 1818 403 1594  C 422 1498 486 1459 602 1459  C 742 1645 883 1760 1062 1907  L 403 -1030  C 365 -1210 269 -1286 64 -1318  L -58 -1338  C -90 -1344 -122 -1350 -122 -1389  L -122 -1510  L -109 -1523  C -109 -1523 326 -1491 557 -1491  C 806 -1491 1242 -1504 1242 -1504  L 1254 -1491  L 1254 -1363  C 1254 -1331 1242 -1318 1216 -1312  L 1094 -1293  C 998 -1280 832 -1248 883 -1030  L 1165 147  C 1261 45 1440 -64 1632 -64  C 2086 -64 2458 186 2739 531  C 3085 954 3258 1389 3258 1850  C 3258 2387 3078 2810 2438 2810  C 2112 2810 1875 2688 1702 2586  z M 2733 1747  C 2733 1434 2605 992 2362 614  C 2189 352 1939 160 1696 160  C 1530 160 1357 243 1222 429  L 1645 2298  C 1805 2400 1990 2515 2234 2515  C 2669 2515 2733 2061 2733 1747  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineOI-3c9" d="M 4173 1638  C 4173 2368 3571 2733 3392 2829  L 3277 2707  C 3635 2310 3725 1952 3725 1677  C 3725 1555 3706 1446 3686 1357  C 3546 736 3334 141 2778 141  C 2438 141 2330 390 2285 838  C 2419 1056 2618 1530 2618 1702  C 2618 1779 2586 1818 2470 1818  C 2253 1818 2106 1370 2106 966  C 2106 915 2106 870 2112 819  C 1830 365 1600 141 1344 141  C 1024 141 870 307 870 672  C 870 806 890 979 934 1178  C 1139 2042 1811 2592 2022 2701  L 1978 2829  C 1325 2483 410 1741 410 685  C 410 115 768 -77 1203 -77  C 1542 -77 1830 115 2138 595  C 2195 90 2496 -77 2803 -77  C 3795 -77 4173 1152 4173 1638  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-2f" d="M 1875 4134  L 1613 4134  L 96 -378  L 358 -378  L 1875 4134  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineOI-46" d="M 2298 2067  C 2483 2067 2560 2016 2560 1875  C 2560 1856 2560 1843 2560 1824  L 2547 1664  C 2541 1645 2547 1613 2579 1613  L 2714 1613  L 2746 1632  C 2771 1888 2803 2061 2829 2189  C 2848 2317 2893 2509 2963 2765  L 2944 2790  L 2810 2790  C 2784 2790 2758 2765 2752 2739  L 2707 2579  C 2650 2400 2560 2310 2349 2310  L 1568 2310  L 1824 3654  C 1856 3808 1946 3872 2093 3872  L 2733 3872  C 3194 3872 3258 3616 3309 3174  L 3488 3206  C 3507 3469 3539 4083 3539 4134  C 3539 4147 3533 4154 3520 4154  C 3405 4134 3373 4128 3226 4128  L 1664 4128  C 1427 4128 1178 4134 890 4141  L 877 4128  L 851 4000  C 845 3981 845 3955 890 3955  L 1069 3942  C 1261 3923 1338 3872 1338 3744  C 1338 3718 1338 3686 1331 3654  L 710 474  C 678 294 589 205 326 186  L 160 173  C 128 173 109 154 102 122  L 77 0  L 90 -13  C 378 -6 627 0 864 0  C 1114 0 1363 -6 1651 -13  L 1664 0  L 1690 122  C 1696 154 1677 173 1645 173  L 1491 186  C 1286 198 1197 250 1197 384  C 1197 410 1203 442 1210 474  L 1517 2067  L 2298 2067  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-4d" transform="translate(0 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(83.899994 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-74" transform="translate(129.599991 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-68" transform="translate(161.199982 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-69" transform="translate(214.999969 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(242.09996 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-75" transform="translate(286.799957 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(339.899948 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-70" transform="translate(364.899933 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(416.799927 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(462.499924 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(499.699921 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6d" transform="translate(545.399918 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(624.399902 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-74" transform="translate(669.099899 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(700.69989 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(745.399887 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(782.599884 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineOI-70" transform="translate(807.599869 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(856.499863 -12.995312) scale(0.7)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-3d" transform="translate(906.905162 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-34" transform="translate(977.565144 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineOI-3c9" transform="translate(1024.065129 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-32" transform="translate(1090.692353 33.423438) scale(0.7)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(1087.065114 -21.776562) scale(0.7)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-2f" transform="translate(1125.437655 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineOI-3c9" transform="translate(1157.737643 0.176563)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-32" transform="translate(1224.364867 36.3) scale(0.7)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineOI-46" transform="translate(1220.737628 -21.776562) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="dyachenko_faraday-matplotlib.axis_4">
+    <g id="dyachenko_faraday-ytick_65">
+     <g id="dyachenko_faraday-line2d_78">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="237.569421" y="202.870223" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_22">
+
+      <g transform="translate(220.144421 206.185575) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="dyachenko_faraday-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_66">
+     <g id="dyachenko_faraday-line2d_79">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="237.569421" y="182.006999" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_23">
+
+      <g transform="translate(220.144421 185.322351) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_67">
+     <g id="dyachenko_faraday-line2d_80">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="237.569421" y="161.143775" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_24">
+
+      <g transform="translate(220.144421 164.459127) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-34" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_68">
+     <g id="dyachenko_faraday-line2d_81">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="237.569421" y="140.280552" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_25">
+
+      <g transform="translate(220.144421 143.595903) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-36" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_69">
+     <g id="dyachenko_faraday-line2d_82">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="237.569421" y="119.417328" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_26">
+
+      <g transform="translate(220.144421 122.732679) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="dyachenko_faraday-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_70">
+     <g id="dyachenko_faraday-line2d_83">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="237.569421" y="98.554104" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_27">
+
+      <g transform="translate(220.144421 101.869455) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_71">
+     <g id="dyachenko_faraday-line2d_84">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="237.569421" y="77.69088" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_28">
+
+      <g transform="translate(220.144421 81.006232) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_72">
+     <g id="dyachenko_faraday-line2d_85">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m67734dca16" x="237.569421" y="56.827656" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_29">
+
+      <g transform="translate(220.144421 60.143008) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-34" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-text_30">
+
+     <g transform="translate(213.624421 151.89894) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="dyachenko_faraday-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineOI-71" d="M 2592 2112  C 2592 2010 2470 1510 2349 1152  C 2202 736 1638 205 1402 205  C 1146 205 1056 653 1056 1011  C 1056 1779 1549 2579 2202 2579  C 2432 2579 2592 2374 2592 2112  z M 1888 -1030  C 1843 -1210 1754 -1286 1549 -1318  L 1427 -1338  C 1395 -1344 1363 -1350 1363 -1389  L 1363 -1510  L 1376 -1523  C 1376 -1523 1818 -1491 2048 -1491  C 2298 -1491 2733 -1504 2733 -1504  L 2746 -1491  L 2746 -1363  C 2746 -1331 2733 -1318 2707 -1312  L 2586 -1293  C 2483 -1280 2323 -1248 2374 -1030  L 3232 2694  C 3238 2720 3245 2758 3245 2790  C 3245 2842 3194 2854 3174 2854  C 3130 2854 3046 2829 2976 2733  L 2790 2470  C 2643 2675 2438 2810 2176 2810  C 1498 2810 518 2042 518 941  C 518 461 666 -64 1267 -64  C 1581 -64 1894 90 2291 640  L 2310 634  L 1888 -1030  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-46" transform="translate(0 0.09375)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6f" transform="translate(48.499985 0.09375)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(98.899979 0.09375)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-63" transform="translate(136.099976 0.09375)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-69" transform="translate(178.899963 0.09375)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6e" transform="translate(205.999954 0.09375)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-67" transform="translate(260.199951 0.09375)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(310.199936 0.09375)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineOI-71" transform="translate(335.199921 0.09375)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-31" transform="translate(384.299911 -13.078125) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <image xlink:href="data:image/png;base64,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" id="dyachenko_faraday-image8e265325ae" transform="scale(1 -1) translate(0 -145.8)" x="237.6" y="-56.88" width="155.88" height="145.8" />
+   <g id="dyachenko_faraday-QuadContourSet_1">
+    <path d="M 237.569421 127.225729  L 237.576163 127.241037  L 237.585605 129.84894  L 240.697421 135.064746  L 240.701552 137.672649  L 242.259298 140.280552  L 242.266185 142.888455  L 243.821539 145.496358  L 243.834797 148.104261  L 245.384283 150.712164  L 245.428976 153.320067  L 248.504667 158.535872  L 248.51224 161.143775  L 250.067352 163.751678  L 250.07834 166.359581  L 251.630574 168.967484  L 251.647029 171.575387  L 253.194529 174.18329  L 253.220238 176.791193  L 254.759545 179.399096  L 254.802211 182.006999  L 256.326259 184.614902  L 256.404068 187.222805  L 257.896212 189.830708  L 258.064731 192.438611  L 259.413801 194.693442  L 260.032432 197.654417  L 260.974114 199.228341  L 261.117158 200.26232  L 262.534426 202.631139  L 263.951695 200.26232  L 264.094739 197.542157  L 265.587887 195.046514  L 265.655052 192.349639  L 267.162132 189.830708  L 267.215365 187.142839  L 268.727834 184.614902  L 268.775678 181.929868  L 270.289843 179.399096  L 270.335991 176.712251  L 271.849072 174.18329  L 271.896303 171.488641  L 273.404716 168.967484  L 273.456616 166.25113  L 274.952043 163.751678  L 275.016929 160.89917  L 276.430894 158.535872  L 276.577242 153.257162  L 278.099919 150.712164  L 278.137555 148.022746  L 279.649097 145.496358  L 279.697868 142.691032  L 281.140062 140.280552  L 281.258181 134.998257  L 282.778713 132.456843  L 282.818493 129.71648  L 284.299555 127.241037  L 284.378806 121.957253  L 285.898448 119.417328  L 285.939119 114.148111  L 287.467476 111.593619  L 287.499432 108.887636  L 289.001064 106.377813  L 289.059745 101.086904  L 290.575123 98.554104  L 290.620058 93.270056  L 292.139541 90.730395  L 292.18037 85.446115  L 293.699715 82.906686  L 293.740683 77.614293  L 295.255174 75.082977  L 295.300996 69.758304  L 296.796173 67.259268  L 296.861309 59.372329  L 298.383791 56.827656  M 350.038729 56.827656  L 350.089608 59.435559  L 350.454334 62.043462  L 351.472259 63.744818  L 351.543758 64.651365  L 351.647673 82.906686  L 351.722257 85.514589  L 352.484535 88.122492  L 353.032571 89.038479  L 353.1228 90.730395  L 353.269922 114.201522  L 353.475776 119.417328  L 354.592884 121.28446  L 354.720913 122.025231  L 354.933298 153.320067  L 355.219693 166.359581  L 355.608087 174.18329  L 356.153197 179.748515  L 356.485156 176.791193  L 356.860426 171.575387  L 356.986592 168.967484  L 357.270956 166.359581  L 358.610271 163.751678  L 358.908937 158.535872  L 359.006848 153.320067  L 359.273823 151.020586  L 359.458353 150.712164  L 360.442614 148.104261  L 360.611021 142.888455  L 360.644209 140.280552  L 360.834136 139.486432  L 361.919325 137.672649  L 362.138999 135.064746  L 362.23515 129.84894  L 362.394449 129.182304  L 363.555912 127.241037  L 363.743923 124.633134  L 363.954761 119.008542  L 365.270497 116.809425  L 365.515074 111.107018  L 366.784253 108.985716  L 367.075387 103.232074  L 368.313912 101.162007  L 368.484799 98.554104  L 368.6357 95.463418  L 369.907163 93.338298  L 370.058341 90.730395  L 370.196013 87.751134  L 371.534142 85.514589  L 371.756326 80.019214  L 373.149372 77.69088  L 373.316638 72.258425  L 374.74733 69.867171  L 374.876951 66.923557  L 376.236408 64.651365  L 376.437264 59.219697  L 377.868426 56.827656  L 377.868426 56.827656  " clip-path="url(#dyachenko_faraday-p71213d7641)" fill="none" stroke="#8e2a3f" />
+   </g>
+   <g id="dyachenko_faraday-patch_6">
+    <path d="M 237.569421 202.870223  L 237.569421 56.827656  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="dyachenko_faraday-patch_7">
+    <path d="M 237.569421 202.870223  L 393.600705 202.870223  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="dyachenko_faraday-text_31">
+
+    <g transform="translate(237.569421 12.827656) scale(0.11 -0.11)" fill="#1c1c1c">
+     <defs>
+      <path id="dyachenko_faraday-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-28" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-62" transform="translate(29.799988 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-29" transform="translate(79.099976 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(108.899963 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-46" transform="translate(133.899948 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(182.399933 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(228.09993 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(265.299927 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-64" transform="translate(310.999924 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(361.599915 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-79" transform="translate(407.299911 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(458.799896 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-73" transform="translate(483.799881 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-74" transform="translate(522.799866 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-61" transform="translate(554.399857 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-62" transform="translate(600.099854 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-69" transform="translate(649.399841 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-6c" transform="translate(676.499832 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-69" transform="translate(702.899826 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-74" transform="translate(729.999817 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-79" transform="translate(761.599808 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(813.099792 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-74" transform="translate(838.099777 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-6f" transform="translate(869.699768 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-6e" transform="translate(920.099762 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-67" transform="translate(974.299759 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-75" transform="translate(1024.299744 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-65" transform="translate(1077.399734 0)" />
+     <use xlink:href="#dyachenko_faraday-LinLibertineO-73" transform="translate(1122.099731 0)" />
+    </g>
+   </g>
+  </g>
+  <g id="dyachenko_faraday-axes_3">
+   <g id="dyachenko_faraday-patch_8">
+    <path d="M 396.721331 197.02852  L 403.439289 197.02852  L 403.439289 62.669359  L 396.721331 62.669359  L 396.721331 197.02852  z " fill="none" />
+   </g>
+   <g id="dyachenko_faraday-matplotlib.axis_5" />
+   <g id="dyachenko_faraday-matplotlib.axis_6">
+    <g id="dyachenko_faraday-ytick_73">
+     <g id="dyachenko_faraday-line2d_86">
+      <defs>
+       <path id="dyachenko_faraday-m95404e89fc" d="M 0 0  L 3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#dyachenko_faraday-m95404e89fc" x="403.439289" y="197.02852" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_32">
+
+      <g transform="translate(409.939289 200.343872) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_74">
+     <g id="dyachenko_faraday-line2d_87">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m95404e89fc" x="403.439289" y="175.786931" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_33">
+
+      <g transform="translate(409.939289 179.102282) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_75">
+     <g id="dyachenko_faraday-line2d_88">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m95404e89fc" x="403.439289" y="154.545341" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_34">
+
+      <g transform="translate(409.939289 157.860692) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-34" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_76">
+     <g id="dyachenko_faraday-line2d_89">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m95404e89fc" x="403.439289" y="133.303751" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_35">
+
+      <g transform="translate(409.939289 136.619103) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-36" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_77">
+     <g id="dyachenko_faraday-line2d_90">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m95404e89fc" x="403.439289" y="112.062161" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_36">
+
+      <g transform="translate(409.939289 115.377513) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-38" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_78">
+     <g id="dyachenko_faraday-line2d_91">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m95404e89fc" x="403.439289" y="90.820571" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_37">
+
+      <g transform="translate(409.939289 94.135923) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-ytick_79">
+     <g id="dyachenko_faraday-line2d_92">
+      <g>
+       <use xlink:href="#dyachenko_faraday-m95404e89fc" x="403.439289" y="69.578982" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="dyachenko_faraday-text_38">
+
+      <g transform="translate(409.939289 72.894333) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-31" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#dyachenko_faraday-LinLibertineO-32" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="dyachenko_faraday-text_39">
+
+     <g transform="translate(432.192961 160.467104) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="dyachenko_faraday-LinLibertineO-47" d="M 2413 4211  C 1344 4211 237 3373 237 1965  C 237 813 1030 -64 2253 -64  C 3008 -64 3603 96 4038 467  C 3968 525 3936 576 3936 646  L 3936 1389  C 3936 1613 4045 1677 4230 1696  C 4269 1734 4269 1888 4230 1926  C 4077 1920 3917 1914 3661 1914  C 3443 1914 3149 1920 2867 1926  C 2829 1888 2829 1734 2867 1696  C 3213 1664 3392 1645 3392 1389  L 3392 410  C 3174 205 2746 166 2400 166  C 1389 166 851 1248 851 2093  C 851 3213 1574 3981 2323 3981  C 3251 3981 3514 3450 3680 2899  C 3750 2893 3814 2906 3891 2938  C 3872 3206 3846 3462 3744 3923  C 3360 3987 3123 4211 2413 4211  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-3c3" d="M 3072 2310  C 3309 2310 3411 2451 3526 2669  L 3456 2746  L 1914 2746  C 1331 2746 877 2566 653 2342  C 384 2074 237 1696 237 1306  C 237 499 800 -64 1677 -64  C 2694 -64 2982 736 2982 1101  C 2982 1670 2586 2112 2202 2310  L 3072 2310  z M 1722 147  C 1062 147 768 768 768 1203  C 768 1811 1056 2310 1882 2310  C 2246 1990 2451 1702 2451 1120  C 2451 518 2131 147 1722 147  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-207b" d="M 1747 3373  L 224 3373  L 224 3123  L 1747 3123  L 1747 3373  z " transform="scale(0.015625)" />
+       <path id="dyachenko_faraday-LinLibertineO-b9" d="M 864 3968  C 941 3968 954 3910 954 3706  L 954 2874  C 954 2547 755 2528 499 2515  C 467 2464 474 2368 499 2330  C 691 2336 883 2336 1114 2336  C 1325 2336 1459 2336 1651 2330  C 1677 2374 1677 2464 1651 2515  C 1434 2528 1299 2547 1299 2874  L 1299 4403  C 1261 4435 1216 4416 1184 4403  C 902 4230 736 4154 435 4045  C 435 3968 448 3910 499 3872  C 659 3930 781 3968 864 3968  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-47" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-72" transform="translate(68.499985 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-6f" transform="translate(105.699982 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-77" transform="translate(156.099976 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-74" transform="translate(230.799957 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-68" transform="translate(262.399948 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(316.199936 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-3c3" transform="translate(341.199921 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-20" transform="translate(398.199905 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-28" transform="translate(423.19989 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-73" transform="translate(452.999878 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-207b" transform="translate(491.999863 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-b9" transform="translate(522.69986 0)" />
+      <use xlink:href="#dyachenko_faraday-LinLibertineO-29" transform="translate(553.399857 0)" />
+     </g>
+    </g>
+   </g>
+   <image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABMAAAF1CAYAAAAKitE/AAAB7ElEQVR4nO2cUQrDMAxDs9H7n3Y/Y9DsDA4P+kDyAcRkyXbcrH39vp+9oLgwpLXWG8Ra19rcbxPT3Bk0F/jTrg2iwWqiYKA1UJp0BXBgtJpgbbYCDsC01likNbw00QrodBqHt9N6m6O5n2mt0Qo4AOOwujsdBDydrC2o++Y8ciqABLPumyk0b9S0Xpps2wbBbusMgGmKz2eoml6aIFjVHIeZplhNEKyjbg4mpsmqiWFVzYPIqU0QrKNuDmYedV0qpmAxambQxKDcMyDDGmQLMquJgnlpdjqNwcRqomAZ1kjZUKxPXEIqQN3PMCxzbbIVkLKhYFhua1jVDGnb6KW8l6a2n4lphtxv1hpzMPHtTqfTGMy7O7H/c0TBwH0nJGfiQvf2sw1WulhN2LQYFm3aqnkAhmGpc5ZhjZSDS4aaIbXJnjVYa2BY7hlgtUaImiF3dV0RHwbzPnEh1UypAPL9TfjNUrJte2myaoI5E78n7FVTa1pxP9PmzFwB4kIHwWracYSYVpwzdN/00tRaw0xTq2ZNewBW047BSJ+F5KwHl3nUtA+DiZeKlLWa/W6olSb7/Ez7F9iQQoc/dmulCX81MYImC6bNWcrtTsYnfkJM2372NJg2Z+1nc7D2s3GIaYrVzDhta1dEcc460cfxB1bNQVm9lZIpAAAAAElFTkSuQmCC" id="dyachenko_faraday-image09ec4761c8" transform="scale(1 -1) translate(0 -134.28)" x="396.72" y="-62.64" width="6.84" height="134.28" />
+   <g id="dyachenko_faraday-LineCollection_1" />
+   <g id="dyachenko_faraday-patch_9">
+    <path d="M 396.721331 197.02852  L 400.08031 197.02852  L 403.439289 197.02852  L 403.439289 62.669359  L 400.08031 62.669359  L 396.721331 62.669359  L 396.721331 197.02852  z " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="dyachenko_faraday-p19b8970869">
+   <rect x="44.326328" y="56.827656" width="156.031285" height="146.042567" />
+  </clipPath>
+  <clipPath id="dyachenko_faraday-p71213d7641">
+   <rect x="237.569421" y="56.827656" width="156.031285" height="146.042567" />
+  </clipPath>
+ </defs>
+</svg>

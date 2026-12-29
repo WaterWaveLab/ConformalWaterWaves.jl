@@ -1,0 +1,210 @@
+[
+  {
+    "key": "conformal-euler-deep",
+    "name": "The deep-water conformal Euler equations",
+    "equation": "\\begin{aligned} y_t &= y_{\\alpha}\\,H(G/J) + x_{\\alpha}\\,(G/J), \\quad x = \\alpha + H y \\\\ \\varphi_t &= \\varphi_{\\alpha}\\,H(G/J) + \\frac{G^2 - \\varphi_{\\alpha}^2}{2 J} - g y - \\frac{p_s}{\\rho} + b_0 \\end{aligned}",
+    "symbols": [
+      ["y", "Free-surface vertical elevation in conformal labels", "m"],
+      ["x", "Free-surface horizontal abscissa ``\\alpha + H y``", "m"],
+      ["φ", "Periodic surface velocity potential", "m²/s"],
+      ["H", "Periodic Hilbert multiplier ``-i\\,\\mathrm{sgn}(k)``", "1"],
+      ["G", "Conformal normal flux ``\\lvert\\partial_{\\alpha}\\rvert\\varphi``", "m/s"],
+      ["J", "Surface Jacobian ``x_{\\alpha}^2 + y_{\\alpha}^2``", "1"],
+      ["g", "Gravitational acceleration", "m/s²"],
+      ["p_s", "Applied excess surface pressure", "Pa"],
+      ["ρ", "Fluid density", "kg/m³"],
+      ["b_0", "Bernoulli gauge constant keeping ``\\langle\\varphi\\rangle = 0``", "m²/s²"]
+    ],
+    "describes": "Exact two-dimensional irrotational periodic waves of arbitrary steepness on infinitely deep water. Because both ``x(\\alpha, t)`` and ``y(\\alpha, t)`` are tracked as parametric functions of the conformal label ``\\alpha``, the solver follows steep crests and overhanging profiles without dividing by the horizontal slope.",
+    "assumes": "The fluid is inviscid, incompressible, and irrotational in a vertical section that repeats with horizontal period ``L``. There is no bottom boundary (``d = \\infty``), and the conformal derivative ``Z_{\\alpha} = x_{\\alpha} + i y_{\\alpha}`` remains nonzero along the free surface.",
+    "suits": "Use it for exact steep gravity waves, breathers, modulation instability, and long-time energy-conserving benchmarks on deep water. Because the Hilbert operator reduces to a single Fourier multiplier, each step requires only fast real transforms and admits arbitrary precision and exponential time integration.",
+    "conserves": "When unforced and undamped, the system conserves the excess volume ``L\\langle y x_{\\alpha}\\rangle``, the horizontal momentum ``-\\rho L\\langle\\varphi y_{\\alpha}\\rangle``, and the total mechanical energy ``\\mathcal{H} = \\rho L\\langle\\varphi G + g y^2 x_{\\alpha}\\rangle/2``.",
+    "solutions": "Linear waves satisfy ``\\omega_k^2 = g\\lvert k\\rvert`` (see [Airy1845](@cite) and [Whitham1974](@cite), p. 403, Eq. (12.1)). Finite-amplitude steady periodic gravity waves of [Stokes1847](@cite) are computed to machine precision by [`stokes_wave`](@ref) using the conformal algorithm of [Clamond2018b](@cite), and rational breather initial data are built by [`peregrine_breather`](@ref).",
+    "source": "The deep-water conformal evolution system was derived in [Dyachenko1996a](@cite), pp. 74 to 77, Eqs. (2.12) to (2.15) and (4.4) to (4.10), and studied numerically in [Zakharov2002](@cite), pp. 283 to 285.",
+    "use": "Write `p = ConformalEuler(length = 2π, points = 128, depth = Inf, gravity = 1.0)`, build an exact steady wave with `u, c, _ = stokes_wave(p; steepness = 0.2)`, and advance it with [`evolve!`](@ref).",
+    "covers": ["ConformalEuler", "flat deep water"]
+  },
+  {
+    "key": "conformal-euler-finite",
+    "name": "The finite-depth strip conformal Euler equations",
+    "equation": "\\begin{aligned} y_t &= y_{\\alpha}\\,U + x_{\\alpha}\\,\\nu, \\quad x = \\alpha + C_D y, \\quad D = d + \\langle y\\rangle \\\\ \\varphi_t &= \\varphi_{\\alpha}\\,U + \\frac{G^2 - \\varphi_{\\alpha}^2}{2 J} - g y + b_0, \\quad U = C_D(\\nu) + c_0 \\end{aligned}",
+    "symbols": [
+      ["D", "Time-dependent conformal strip width ``d + \\langle y\\rangle``", "m"],
+      ["d", "Positive still-water depth below ``z = 0``", "m"],
+      ["C_D", "Strip conjugation multiplier ``-i\\,\\mathrm{sgn}(k)\\,\\mathrm{coth}(\\lvert k\\rvert D)``", "1"],
+      ["G", "Strip normal flux ``\\lvert k\\rvert\\tanh(\\lvert k\\rvert D)\\varphi``", "m/s"],
+      ["ν", "Normal velocity ratio ``G / J``", "m/s"],
+      ["U", "Tangential conformal transport ``C_D(\\nu) + c_0``", "m/s"],
+      ["c_0", "Tangential gauge velocity", "m/s"]
+    ],
+    "describes": "Exact periodic potential waves over a flat horizontal bed of arbitrary finite depth ``d``. The instantaneous fluid domain is mapped conformally onto a horizontal strip ``-D(t) \\leqslant \\beta \\leqslant 0`` whose width ``D(t)`` evolves automatically with the mean conformal elevation ``\\langle y\\rangle``.",
+    "assumes": "The fluid is inviscid, incompressible, and irrotational above a flat impermeable bed ``Y = -d`` with ``D(t) > 0`` and ``y(\\alpha, t) + d > 0`` everywhere along the surface.",
+    "suits": "Use it for shallow, intermediate, and steep finite-depth periodic waves and solitary waves in long periodic boxes. Every hyperbolic strip multiplier is evaluated in overflow-free exponential form so both extreme shallow and deep regimes remain accurate in any floating-point precision.",
+    "conserves": "When unforced and undamped, the system conserves the total water volume ``L(d + \\langle y x_{\\alpha}\\rangle)``, the excess volume ``L\\langle y x_{\\alpha}\\rangle``, the horizontal momentum ``-\\rho L\\langle\\varphi y_{\\alpha}\\rangle``, and the total energy ``\\mathcal{H} = \\rho L\\langle\\varphi G + g y^2 x_{\\alpha}\\rangle/2``.",
+    "solutions": "Linear waves satisfy ``\\omega_k^2 = g\\lvert k\\rvert\\tanh(\\lvert k\\rvert d)`` (see [Airy1845](@cite)). Exact finite-depth steady periodic waves are computed by [`stokes_wave`](@ref) ([Clamond2018b](@cite)), and exact solitary waves are computed by [`solitary_wave`](@ref) using the Petviashvili method for the Babenko equation of [Clamond2013](@cite) and [Dutykh2013b](@cite).",
+    "source": "The finite-depth time-dependent conformal strip equations were derived in [Choi1999](@cite), pp. 756 to 758, Eqs. (28) to (36), and placed in the present spectral form in [Li2004](@cite), pp. 306 to 307, Eqs. (2) to (7).",
+    "use": "Write `p = ConformalEuler(length = 2π, points = 128, depth = 0.5, gravity = 1.0)`, build a wave with [`stokes_wave`](@ref) or [`solitary_wave`](@ref), and evolve it with [`evolve!`](@ref).",
+    "covers": ["flat finite depth"]
+  },
+  {
+    "key": "conformal-euler-capillary",
+    "name": "The capillary–gravity conformal Euler equations",
+    "equation": "\\begin{aligned} \\varphi_t &= \\varphi_{\\alpha}\\,U + \\frac{G^2 - \\varphi_{\\alpha}^2}{2 J} - g y + \\frac{\\sigma}{\\rho}\\,\\kappa + b_0 \\\\ \\kappa &= \\frac{x_{\\alpha} y_{\\alpha\\alpha} - y_{\\alpha} x_{\\alpha\\alpha}}{J^{3/2}} \\end{aligned}",
+    "symbols": [
+      ["σ", "Surface tension coefficient", "N/m"],
+      ["κ", "Signed free-surface curvature, positive at troughs", "1/m"],
+      ["J", "Surface Jacobian ``x_{\\alpha}^2 + y_{\\alpha}^2``", "1"],
+      ["U", "Tangential conformal transport ``C_D(G/J) + c_0``", "m/s"]
+    ],
+    "describes": "Exact capillary–gravity and pure capillary water waves, including multi-valued overhanging profiles where ``x_{\\alpha} < 0`` over parts of the crest or trough. The Laplace pressure jump ``-\\sigma\\kappa`` is evaluated directly from the parametric derivatives ``(x_{\\alpha}, y_{\\alpha}, x_{\\alpha\\alpha}, y_{\\alpha\\alpha})`` with no assumption of a single-valued graph.",
+    "assumes": "The fluid is inviscid and irrotational with constant surface tension ``\\sigma \\geqslant 0`` along a smooth non-self-intersecting free surface.",
+    "suits": "Use it for short ripples, Wilton ripples, capillary–gravity solitary wavepackets, and overturning pure capillary waves up to self-contact. Calling [`surface_nodes`](@ref) returns the full parametric curve through an overhang, whereas [`surface_elevation`](@ref) throws `OverturningSurfaceError` whenever the certified single-valuedness check detects ``x_{\\alpha} \\leqslant 0``.",
+    "conserves": "When unforced and undamped, the system conserves excess volume, horizontal momentum, and the total capillary–gravity energy ``\\mathcal{H} = \\rho L\\langle\\varphi G + g y^2 x_{\\alpha}\\rangle/2 + \\sigma L\\langle\\sqrt{J} - x_{\\alpha}\\rangle``.",
+    "solutions": "Linear waves satisfy ``\\omega_k^2 = (g\\lvert k\\rvert + (\\sigma/\\rho)\\lvert k\\rvert^3)\\tanh(\\lvert k\\rvert d)``. Exact deep-water pure capillary waves of arbitrary amplitude up to the self-contact limit ``H_w/\\lambda \\approx 0.729764`` (including strictly overhanging waves above ``H_w/\\lambda = 2/\\pi``) are built by [`crapper_wave`](@ref) from [Crapper1957](@cite).",
+    "source": "The parametric curvature formulation in conformal coordinates appears in [Crapper1957](@cite), pp. 533 to 538, [Milewski2010](@cite), pp. 467 to 469, Eqs. (2.23) to (2.29), and [Dyachenko2019c](@cite).",
+    "use": "Write `dom = PeriodicBoxDomain(2π, 256; depth = Inf, gravity = 1e-30, density = 1.0)`, `p = ConformalEuler(dom; tension = 1.0, regime_check = :warn)`, and construct an overhanging wave with `u, c, info = crapper_wave(p; parameter = 0.43)` (using a negligible positive gravity because `PeriodicBoxDomain` requires strictly positive gravity).",
+    "covers": ["capillary gravity"]
+  },
+  {
+    "key": "conformal-euler-vorticity",
+    "name": "The constant-vorticity conformal Euler equations",
+    "equation": "\\begin{aligned} y_t &= y_{\\alpha}\\,U + x_{\\alpha}\\,\\nu, \\quad \\nu = \\frac{G - (U_0 + \\Omega y)\\,y_{\\alpha}}{J} \\\\ \\varphi_t &= \\varphi_{\\alpha}\\,U + \\frac{G^2 - \\varphi_{\\alpha}^2}{2 J} - \\frac{(U_0 + \\Omega y)\\,x_{\\alpha}\\varphi_{\\alpha}}{J} + \\Omega\\psi - g y + \\frac{\\sigma}{\\rho}\\kappa + b_0 \\end{aligned}",
+    "symbols": [
+      ["Ω", "Constant vertical shear ``\\partial_Y U`` (vorticity ``-\\Omega``)", "1/s"],
+      ["U_0", "Constant background horizontal current at ``Y = 0``", "m/s"],
+      ["ψ", "Harmonic conjugate stream function satisfying ``\\psi_{\\alpha} = -G``", "m²/s"],
+      ["ν", "Conformal normal velocity including shear flux", "m/s"],
+      ["U", "Tangential conformal transport ``C_D(\\nu) + c_0``", "m/s"]
+    ],
+    "describes": "Exact nonlinear periodic waves riding on a linear vertical shear flow ``U(Y) = U_0 + \\Omega Y`` of constant vorticity over a flat bed. Because the rotational part is prescribed analytically, the remaining perturbation velocity field stays harmonic and retains the exact strip conformal mapping.",
+    "assumes": "The total fluid velocity is the sum of the prescribed linear shear ``(U_0 + \\Omega Y, 0)`` and the gradient of a periodic harmonic potential ``\\Phi``, over a flat horizontal bed of infinite or finite depth.",
+    "suits": "Use it for nonlinear waves on vertically sheared currents where constant vorticity shifts dispersion, steepness limits, and crest geometry. Both finite-depth and deep-water configurations preserve the exact rotational Hamiltonian and rotational impulse.",
+    "conserves": "When unforced and undamped, the system conserves excess volume, the rotational horizontal momentum ``M_{\\Omega} = \\rho L\\langle y\\varphi_{\\alpha} + (\\Omega/2) y^2 x_{\\alpha}\\rangle``, and the rotational Hamiltonian ``\\mathcal{H}_{\\Omega} = \\mathcal{H} + \\rho L\\langle (\\Omega/2) y^2\\varphi_{\\alpha} + (\\Omega^2/6) y^3 x_{\\alpha}\\rangle``.",
+    "solutions": "Linear waves satisfy the quadratic dispersion relation ``(\\omega - U_0 k)^2 + \\Omega\\tanh(k d)(\\omega - U_0 k) - (g k + (\\sigma/\\rho) k^3)\\tanh(k d) = 0``, computed by [`dispersion_frequency`](@ref) and sampled by [`airy_wave`](@ref).",
+    "source": "The time-dependent constant-vorticity conformal equations at arbitrary finite depth were derived in [Choi2009a](@cite), pp. 30 to 32, Eqs. (2.17) to (2.24), and analyzed further in [Ribeiro2017](@cite), pp. 794 to 796, Eqs. (2.1) to (2.20), and [Murashige2020](@cite).",
+    "use": "Write `p = ConformalEuler(length = 2π, points = 128, depth = 1.0, gravity = 1.0, vorticity = 0.5)` and inspect the shifted branches with [`dispersion_frequency`](@ref) and [`airy_wave`](@ref).",
+    "covers": ["constant vorticity"]
+  },
+  {
+    "key": "conformal-euler-forced",
+    "name": "The forced, damped, and stochastic conformal Euler equations",
+    "equation": "\\begin{aligned} y_t &= N_y(y, \\varphi) - \\gamma_k y + \\mu_0(y, \\gamma) \\\\ \\varphi_t &= N_{\\varphi}(y, \\varphi) - \\gamma_k \\varphi - \\frac{p_s}{\\rho} - \\sigma_k\\,\\dot{W}_k(t) \\end{aligned}",
+    "symbols": [
+      ["γ_k", "Nonnegative modal spectral damping and filter rate", "1/s"],
+      ["μ_0", "Mean elevation counter-drift preserving physical volume", "m/s"],
+      ["p_s", "Deterministic excess surface pressure load", "Pa"],
+      ["σ_k", "White-noise modal pressure amplitude divided by density ``\\rho``", "m²/s^(3/2)"],
+      ["W_k", "Independent complex Brownian motions on forced modes (unit variance per unit time)", "√s"]
+    ],
+    "describes": "Exact conformal water waves (with conservative flat-bed rates ``N_y(y, \\varphi)`` and ``N_{\\varphi}(y, \\varphi)``) driven by deterministic surface pressure, modal high- and low-wavenumber dissipation, smooth exponential spectral filtering, and stochastic white-noise pressure forcing for wave-turbulence ensembles.",
+    "assumes": "Modal damping rates ``\\gamma_k \\geqslant 0`` vanish on the mean mode ``k = 0``, and the nonlinear volume-preserving mean counter-drift ``\\mu_0`` stays nonsingular (``\\partial\\langle y x_{\\alpha}\\rangle / \\partial y_0 > 0``).",
+    "suits": "Use it for wind-pressure forcing, wave-turbulence cascades with low- and high-wavenumber sinks, and controlled exponential filtering. The helper [`damping_power`](@ref) reports the exact instantaneous rate of mechanical energy loss so energy budgets close quantitatively.",
+    "conserves": "Even under arbitrary modal dissipation ``\\gamma_k``, the mean counter-drift ``\\mu_0`` keeps the physical excess volume ``L\\langle y x_{\\alpha}\\rangle`` strictly constant. Mechanical energy evolves according to the exact work-dissipation identity checked in the energy-balance tests.",
+    "solutions": "In the linear stochastic limit each forced mode executes an exact complex Ornstein–Uhlenbeck process whose stationary variance and energy injection rate match the analytic formulas of [Gardiner2004](@cite).",
+    "source": "Exponential spectral filtering follows [Hou2007](@cite), p. 381, Eq. (5), while stochastic pressure forcing and volume-preserving damping follow the conformal wave-turbulence formulation of [Dyachenko1996a](@cite) and [Gardiner2004](@cite).",
+    "use": "Pass `pressure = (x, t) -> ...` with `pressure_space = :physical` (or `:modes`, the default for normalized modal coefficients `pressure(k, t)`), `nu_hi`, `nu_lo`, `filter_strength`, or `noise` / `sigma` (in ``\\mathrm{Pa}\\sqrt{\\mathrm{s}}``, entering ``\\varphi_t`` as ``-\\sigma_k \\dot{W}_k`` after dividing by ``\\rho``) with `k_force` to [`ConformalEuler`](@ref) and monitor deterministic dissipation with [`damping_power`](@ref).",
+    "covers": ["forced damped"]
+  },
+  {
+    "key": "variable-bed-conformal-euler",
+    "name": "The static variable-bathymetry conformal Euler equations",
+    "equation": "\\begin{aligned} x &= \\alpha + C_D y + S_D h, \\quad x_b = \\alpha + S_D y + C_D h, \\quad h = b(x_b) \\\\ D &= \\langle y + h\\rangle, \\quad G = \\lvert k\\rvert\\tanh(\\lvert k\\rvert D)\\varphi, \\quad U = C_D(G/J) + c_0 \\end{aligned}",
+    "symbols": [
+      ["b", "Prescribed positive physical seabed depth ``b(x) > 0``", "m"],
+      ["h", "Mapped seabed depth ``b(x_b(\\alpha, t))``", "m"],
+      ["x_b", "Physical abscissa along the seabed ``\\beta = -D``", "m"],
+      ["C_D", "Strip conjugation multiplier ``-i\\,\\mathrm{sgn}(k)\\,\\mathrm{coth}(\\lvert k\\rvert D)``", "1"],
+      ["S_D", "Cross-strip multiplier ``-i\\,\\mathrm{sgn}(k)\\,\\mathrm{csch}(\\lvert k\\rvert D)``", "1"],
+      ["D", "Instantaneous conformal strip width ``\\langle y + h\\rangle``", "m"]
+    ],
+    "describes": "Exact nonlinear periodic waves propagating over arbitrary smooth, steep, or multi-harmonic periodic seabed topography ``Y = -b(X)`` (shown here for zero background current and the `:mean` horizontal gauge; nonzero current adds ``-U_0 h_{\\alpha}`` to the periodic potential bed flux). At every instant the projected bed correspondence ``h(\\alpha) = P_{K_{\\mathrm{bed}}}[b(x_b(\\alpha))]`` is solved implicitly to working precision on the retained bed bandwidth.",
+    "assumes": "The physical bed depth ``b(x)`` is periodic with period ``L``, strictly positive, and well resolved by the retained bed bandwidth ``K_{\\mathrm{bed}}``, with ``\\partial_{\\alpha} x_b > 0`` and ``y + b(x) > 0`` everywhere.",
+    "suits": "Use it for nonlinear shoaling over submerged bars, Bragg scattering over periodic ripples, and exact wave–topography interaction beyond mild-slope approximations. Both the `:mean` gauge and the `:anchor` gauge keep flat-bed steady waves free of spurious phase drift.",
+    "conserves": "Over a static bed with no forcing or damping, the system conserves the total water volume ``L\\langle y x_{\\alpha} + h x_{b,\\alpha}\\rangle`` and the total mechanical energy ``\\mathcal{H} = \\rho L\\langle\\varphi G + g y^2 x_{\\alpha}\\rangle/2 + \\sigma L\\langle\\sqrt{J} - x_{\\alpha}\\rangle``. Horizontal momentum exchanges with the topography through the bottom pressure force.",
+    "solutions": "Analytic periodic test domains generated by explicit strip maps ``Z(w)`` verify the implicit bed solver, surface and seabed kinematics, and energy integrals to full working precision. Over a constant bed ``b(x) \\equiv d``, all steady Stokes and solitary waves reproduce the flat-bed solver exactly.",
+    "source": "The conformal variable-bed formulation was introduced in [Ruban2004](@cite), p. 066302-6, Eqs. (52) to (56), studied for stationary topography with background current in [Viotti2014](@cite), pp. 111 to 115 (whose printed misprints are corrected in our implementation and documented in the manual), and paired with fast implicit bed solvers in [Wilkening2023](@cite), pp. 3 to 9.",
+    "use": "Write `p = VariableBedConformalEuler(x -> 1.0 - 0.3 * exp(-2 * sin((x - π)/2)^2); length = 2π, points = 128, depth = 1.0)` and inspect the mapped bed with [`bed_nodes`](@ref) and [`bed_pressure`](@ref).",
+    "covers": ["VariableBedConformalEuler"]
+  },
+  {
+    "key": "moving-bed-conformal-euler",
+    "name": "The moving-bathymetry conformal Euler equations",
+    "equation": "\\begin{aligned} f &= -b_t(x_b, t)\\,x_{b,\\alpha}, \\quad G = \\lvert k\\rvert\\tanh(\\lvert k\\rvert D)\\varphi + \\mathrm{sech}(\\lvert k\\rvert D) f \\\\ U &= C_D(G/J) - S_D(f/J_b) + c_0, \\quad \\frac{d\\mathcal{H}}{dt} = \\int_0^L (p_b - \\rho g b)\\,(-b_t)\\,dX \\end{aligned}",
+    "symbols": [
+      ["b_t", "Partial time derivative ``\\partial_t b(x, t)`` at fixed ``x``", "m/s"],
+      ["f", "Conformal seabed normal flux ``-b_t x_{b,\\alpha}``", "m/s"],
+      ["J_b", "Seabed Jacobian ``x_{b,\\alpha}^2 + h_{\\alpha}^2``", "1"],
+      ["p_b", "Total fluid pressure on the moving seabed", "Pa"]
+    ],
+    "describes": "Exact nonlinear wave generation by a time-dependent seabed ``Y = -b(X, t)`` (shown here for zero background current; nonzero current adds ``-U_0 h_{\\alpha}`` to the periodic potential bed flux), such as coseismic seafloor uplift, submarine landslides, and moving bottom topography. The moving kinematic bed boundary condition enters both the Dirichlet–Neumann operator via ``\\mathrm{sech}(\\lvert k\\rvert D) f`` and the conformal transport velocity via ``-S_D(f/J_b)``.",
+    "assumes": "Both the positive depth ``b(x, t)`` and its fixed-``x`` partial time derivative ``b_t(x, t)`` are supplied, with optional analytic derivatives ``b_x``, ``b_{xt}``, and ``b_{tt}`` for highest accuracy in [`bed_pressure`](@ref) and [`subsurface_kinematics`](@ref).",
+    "suits": "Use it for exact nonlinear wave generation by seafloor deformation and tsunami source benchmarks without hydrostatic or small-amplitude approximations. Every moving-bed run can be checked directly against total volume conservation and the exact mechanical power identity ``d\\mathcal{H}/dt = \\int (p_b - \\rho g b)(-b_t)\\,dX``.",
+    "conserves": "Total fluid volume ``V = L\\langle y x_{\\alpha} + h x_{b,\\alpha}\\rangle`` is strictly conserved by incompressibility, while the displaced surface area changes at rate ``dV_{\\mathrm{ex}}/dt = -\\int b_t\\,dX`` and the mechanical energy change equals the exact seabed pressure work minus the moving seabed datum shift.",
+    "solutions": "A spatially uniform vertical piston ``b(x, t) = d_0 + \\delta(t)`` produces an exact analytic vertical rigid-body translation of the flat free surface with hydrostatic bed pressure modified by the uniform vertical acceleration ``-\\delta''(t)``.",
+    "source": "The conformal moving-bottom equations were derived in [Ruban2005](@cite), pp. 195 to 198, Eqs. (1) to (29) and (35) to (40), extending the stationary-topography strip formulation studied in [Viotti2014](@cite) and [Flamarion2019](@cite).",
+    "use": "Pass `moving = true` together with `bed(x, t)` and `bed_t(x, t)` to [`VariableBedConformalEuler`](@ref) and evaluate bottom pressure with [`bed_pressure`](@ref).",
+    "covers": ["moving bed"]
+  },
+  {
+    "key": "dyachenko-conformal-euler",
+    "name": "The deep-water Dyachenko polynomial conformal equations",
+    "equation": "\\begin{aligned} R_t &= i\\,(U R_{\\alpha} - R U_{\\alpha}), \\quad U = 2 P^{-}(\\mathrm{Re}(V \\overline{R})) \\\\ V_t &= i\\,(U V_{\\alpha} - R B_{\\alpha}) + g(R - 1), \\quad B = P^{-}(\\lvert V\\rvert^2) \\end{aligned}",
+    "symbols": [
+      ["R", "Reciprocal conformal derivative ``1 / Z_{\\alpha}``", "1"],
+      ["V", "Complex analytic velocity ``i F_{\\alpha} / Z_{\\alpha}``", "m/s"],
+      ["U", "Analytic transport velocity ``2 P^{-}(\\mathrm{Re}(V \\overline{R}))``", "m/s"],
+      ["B", "Projected squared speed ``P^{-}(\\lvert V\\rvert^2)``", "m²/s²"],
+      ["P⁻", "Szegő projector onto nonpositive Fourier modes (half weight at ``k = 0``)", "1"]
+    ],
+    "describes": "Exact deep-water gravity waves formulated directly in the complex analytic variables ``R = 1/Z_{\\alpha}`` and ``V = i F_{\\alpha}/Z_{\\alpha}``. All nonlinear terms are purely quadratic and cubic polynomials with no division by the Jacobian ``J``, making this formulation especially clean for steep breaking waves and high-order exponential integration.",
+    "assumes": "The water is infinitely deep (``d = \\infty``), surface tension and external forcing vanish, and ``R`` has mean ``R_0 = 1`` with ``V_0 = 0`` and no zeros in the lower half-plane.",
+    "suits": "Use it for very steep deep-water gravity waves, extreme Stokes waves, and polynomial nonlinear analysis where avoiding ``1/J`` divisions improves spectral resolution. States convert bidirectionally with deep-water [`ConformalEuler`](@ref) via [`conformal_state`](@ref).",
+    "conserves": "The evolution preserves the analyticity constraints ``R_0 = 1`` and ``V_0 = 0``, the physical excess volume (anchored by `excess_volume_target`), the horizontal momentum, and the exact Euler Hamiltonian.",
+    "solutions": "Exact deep-water Stokes waves from [`stokes_wave`](@ref) and Peregrine breather data from [`peregrine_breather`](@ref) convert directly into `(R, V)` states and agree closely with [`ConformalEuler`](@ref) when spatially resolved (for example, reaching relative elevation difference ``1.07 \\times 10^{-13}`` after one period on the 128-point steep Stokes benchmark at `rtol = 1e-11`).",
+    "source": "The polynomial ``(R, V)`` equations were introduced in [Zakharov2002](@cite), p. 285, Eqs. (2.12) to (2.13) (with the restored factor of two in the preceding transport equation (2.9) documented in the manual), and analyzed further in [Dyachenko2015](@cite) and [Lushnikov2017](@cite).",
+    "use": "Write `p = DyachenkoConformalEuler(length = 2π, points = 128, gravity = 1.0)`, convert any deep-water state with `rv = conformal_state(p, u)`, and advance it with [`evolve!`](@ref).",
+    "covers": ["DyachenkoConformalEuler"]
+  },
+  {
+    "key": "faraday-conformal-euler",
+    "name": "The parametrically forced Faraday conformal Euler equations",
+    "equation": "\\begin{aligned} y_t &= y_{\\alpha}\\,U + x_{\\alpha}\\,\\nu - \\gamma_k y + \\mu_0(y, \\gamma) \\\\ \\varphi_t &= \\varphi_{\\alpha}\\,U + \\frac{G^2 - \\varphi_{\\alpha}^2}{2 J} - g_e(t)\\,y + \\frac{\\sigma}{\\rho}\\kappa - \\gamma_k\\varphi + b_0 \\\\ g_e(t) &= g_0 + a_F\\cos(\\omega_F t + \\theta_F) \\end{aligned}",
+    "symbols": [
+      ["g_e", "Effective vertical acceleration in the oscillating tank frame", "m/s²"],
+      ["g_0", "Mean gravitational acceleration", "m/s²"],
+      ["a_F", "Peak vertical oscillation acceleration amplitude", "m/s²"],
+      ["ω_F", "Angular driving frequency", "rad/s"],
+      ["θ_F", "Initial forcing phase", "rad"],
+      ["γ_k", "Modal linear damping rate", "1/s"]
+    ],
+    "describes": "Exact nonlinear standing capillary–gravity waves in a vertically vibrated fluid layer described in the tank's accelerating reference frame. Periodic modulation of the effective gravity drives subharmonic and harmonic parametric resonances that saturate through full Euler nonlinearity.",
+    "assumes": "The tank oscillates rigidly along the vertical axis with prescribed acceleration ``g_e(t)`` (either harmonic or a custom `gravity_law(t)`) over a flat horizontal bed.",
+    "suits": "Use it for subharmonic and harmonic Faraday tongues, critical threshold measurements under modal damping, and steep standing Faraday waves. The companion helper [`faraday_floquet`](@ref) integrates the two-component linear monodromy matrix numerically over one period (`ETDRK43` with configurable `steps`) to compute Floquet multipliers and growth rates.",
+    "conserves": "Physical excess volume is conserved identically even under time-dependent gravity and modal damping. Because ``g_e(t)`` injects and extracts potential energy periodically, the instantaneous Hamiltonian varies with the forcing cycle and returns to conservation when ``a_F = 0`` and ``\\gamma_k = 0``.",
+    "solutions": "In the linear limit each Fourier mode obeys the damped Mathieu equation with dimensionless parameters ``p_m = 4\\omega_m^2/\\omega_F^2`` and ``q_m = 2 a_F \\lvert k_m\\rvert\\tanh(\\lvert k_m\\rvert d)/\\omega_F^2`` (restoring the factor of four omitted in [Benjamin1954a](@cite), p. 508, as proved in the manual).",
+    "source": "The parametric instability of standing waves on a vertically vibrated liquid was discovered in [Faraday1831](@cite) and formulated through the Mathieu equation in [Benjamin1954a](@cite), pp. 506 to 510.",
+    "use": "Write `p = FaradayConformalEuler(length = 2π, points = 128, depth = 1.0, amplitude = 0.25, frequency = 2.0)` and inspect stability tongues with [`faraday_floquet`](@ref).",
+    "covers": ["FaradayConformalEuler"]
+  },
+  {
+    "key": "ehd-conformal-euler",
+    "name": "The electrohydrodynamic conformal Euler equations",
+    "equation": "\\begin{aligned} \\varphi_t &= \\varphi_{\\alpha}\\,U + \\frac{G^2 - \\varphi_{\\alpha}^2}{2 J} - g y + \\frac{\\sigma}{\\rho}\\kappa + \\frac{\\chi}{2}\\left(\\frac{Q^2}{J} - 1\\right) + b_0 \\\\ \\chi &= \\frac{\\epsilon_d E_{\\infty}^2}{\\rho}, \\quad x(s_u + r) + H_u y(s_u + r) = s_u, \\quad Q = \\frac{d s_u}{d\\alpha} \\end{aligned}",
+    "symbols": [
+      ["χ", "Electrohydrodynamic field parameter ``\\epsilon_d E_{\\infty}^2 / \\rho``", "m²/s²"],
+      ["ε_d", "Upper dielectric permittivity", "F/m"],
+      ["E_∞", "Uniform vertical electric field as ``Y \\to +\\infty``", "V/m"],
+      ["r", "Conformal welding shift ``\\alpha(s_u) - s_u``", "m"],
+      ["Q", "Inverse welding derivative ``d s_u / d\\alpha``", "1"],
+      ["H_u", "Upper-grid periodic Hilbert transform", "1"]
+    ],
+    "describes": "Exact nonlinear capillary–gravity waves on a perfectly conducting liquid beneath a semi-infinite dielectric carrying a uniform vertical electric field ``E_{\\infty}``. The renormalized electrostatic Maxwell stress ``(\\chi/2)(Q^2/J - 1)`` (with rest-state static offset ``-\\rho\\chi/2`` absorbed into the total pressure datum) acts upward along the free surface and is evaluated via conformal welding between the lower fluid strip and the upper dielectric half-plane.",
+    "assumes": "The liquid is an ideal conductor at constant electric potential, the upper region is an unbounded uniform dielectric with permittivity ``\\epsilon_d``, and the surface remains smooth and non-self-intersecting so the welding correspondence stays strictly monotonic (``1 + r' > 0``).",
+    "suits": "Use it for nonlinear electrohydrodynamic waves, critical field instability, and exact electric–capillary–gravity energy balances. The welding map is solved to working precision with an analytic inverse preconditioner applied in ``O(M\\log M)`` operations per iteration.",
+    "conserves": "When unforced and undamped, the system conserves excess volume, horizontal momentum, and the total electrohydrodynamic Hamiltonian ``\\mathcal{H}_{\\mathrm{EHD}} = \\mathcal{H}_{\\mathrm{mech}} - (\\rho\\chi/2) L(\\langle y_u\\rangle - \\langle y x_{\\alpha}\\rangle)``, where ``\\langle y_u\\rangle`` is the upper-conformal mean surface elevation.",
+    "solutions": "Linear waves obey ``\\omega_k^2 = (g\\lvert k\\rvert + (\\sigma/\\rho)\\lvert k\\rvert^3 - \\chi k^2)\\tanh(\\lvert k\\rvert d)``. For positive surface tension ``\\sigma > 0``, the flat surface loses linear stability on the continuous spectrum when ``\\chi`` exceeds ``\\chi_c = 2\\sqrt{g\\sigma/\\rho}`` (in ``\\mathrm{m}^2/\\mathrm{s}^2``), corresponding to the continuum critical field ``E_c = (4\\rho g\\sigma / \\epsilon_d^2)^{1/4}`` (in ``\\mathrm{V}/\\mathrm{m}``), whereas [`critical_electric_field`](@ref) returns the minimum over the discrete retained grid modes ``k_n \\in p.k`` (which equals the continuum value whenever ``k_c = \\sqrt{\\rho g / \\sigma}`` lies on the grid).",
+    "source": "The linear instability threshold was established in [Taylor1965](@cite) and [Melcher1969](@cite), while the unsteady conformal-welding formulation follows [Yang2020](@cite), [Hunt2020](@cite), and [Gao2023a](@cite), pp. 4 to 9 (with the corrected strip operators and mean terms proved in the manual).",
+    "use": "Write `p = ElectrohydrodynamicConformalEuler(length = 2π, points = 128, depth = Inf, gravity = 1.0, tension = 0.25, chi = 0.5)` and compute the onset threshold with [`critical_electric_field`](@ref).",
+    "covers": ["ElectrohydrodynamicConformalEuler"]
+  }
+]

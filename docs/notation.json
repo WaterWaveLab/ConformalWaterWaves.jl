@@ -1,0 +1,53 @@
+{
+  "conformal": [
+    ["α", "Conformal horizontal label along the periodic strip", "m"],
+    ["β", "Conformal vertical coordinate (−D ⩽ β ⩽ 0)", "m"],
+    ["w", "Complex conformal coordinate α + i β", "m"],
+    ["Z", "Conformal map X + i Y from the strip to the fluid", "m"],
+    ["L", "Physical horizontal period", "m"],
+    ["d", "Still-water depth below z = 0 (positive or ∞)", "m"],
+    ["D", "Instantaneous conformal strip width ⟨y + h⟩", "m"],
+    ["y", "Free-surface vertical coordinate Y(α, 0, t)", "m"],
+    ["x", "Free-surface horizontal coordinate X(α, 0, t)", "m"],
+    ["A", "Surface horizontal stretch along the conformal label", "1"],
+    ["B", "Surface vertical derivative along the conformal label", "1"],
+    ["J", "Surface Jacobian determinant A² + B²", "1"],
+    ["φ", "Periodic velocity potential on the free surface", "m²/s"],
+    ["ψ", "Harmonic conjugate stream function on the free surface", "m²/s"],
+    ["G", "Conformal normal velocity flux on the free surface", "m/s"],
+    ["κ", "Signed free-surface curvature (positive at troughs)", "1/m"],
+    ["g", "Gravitational acceleration", "m/s²"],
+    ["ρ", "Fluid density", "kg/m³"],
+    ["σ", "Surface tension coefficient", "N/m"],
+    ["ℋ", "Total mechanical Hamiltonian per unit crest width", "J/m"]
+  ],
+  "bathymetry": [
+    ["b", "Prescribed physical seabed depth b(X, t) > 0", "m"],
+    ["h", "Bed depth in conformal labels b(x_b, t)", "m"],
+    ["x_b", "Physical horizontal coordinate on the seabed β = −D", "m"],
+    ["A_b", "Seabed horizontal stretch along the conformal label", "1"],
+    ["B_b", "Seabed vertical slope along the conformal label", "1"],
+    ["J_b", "Seabed Jacobian A_b² + B_b²", "1"],
+    ["f", "Conformal geometric seabed normal flux", "m/s"],
+    ["C_D", "Strip conjugation multiplier −i coth(k D)", "1"],
+    ["S_D", "Cross-strip multiplier −i csch(k D)", "1"],
+    ["c_0", "Tangential transport gauge constant", "m/s"],
+    ["U_0", "Constant background horizontal current", "m/s"],
+    ["p_b", "Total gauge pressure on the seabed", "Pa"]
+  ],
+  "fields": [
+    ["R", "Reciprocal conformal derivative 1 / Z′ in deep water", "1"],
+    ["V", "Complex analytic velocity variable i F′ / Z′", "m/s"],
+    ["P_minus", "Szegő projector onto nonpositive modes (half weight at k = 0)", "1"],
+    ["Ω", "Constant vertical shear rate (scalar vorticity −Ω)", "1/s"],
+    ["ω_F", "Faraday vertical oscillation angular frequency", "rad/s"],
+    ["a_F", "Peak vertical tank acceleration amplitude", "m/s²"],
+    ["E_inf", "Applied uniform vertical electric field strength as Y → +∞", "V/m"],
+    ["ε_d", "Upper dielectric permittivity", "F/m"],
+    ["χ", "Electric field parameter ε_d E_∞² / ρ", "m²/s²"],
+    ["r", "Conformal welding shift α(s_u) − s_u", "m"],
+    ["Q", "Inverse welding derivative ds_u / dα", "1"],
+    ["γ_k", "Modal spectral damping and filter rate at wavenumber k", "1/s"],
+    ["p_s", "Applied excess surface pressure", "Pa"]
+  ]
+}

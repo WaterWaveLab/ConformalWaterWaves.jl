@@ -1,0 +1,19 @@
+{
+  "crapperContactA": {"value": 0.454670016452, "digits": 6},
+  "crapperContactSteepness": {"value": 0.729764225788, "digits": 6},
+  "stokesSpeed25": {"value": 1.031746184460, "digits": 6},
+  "stokesEnergyDrift20": {"value": "1.22e-14", "digits": 0},
+  "solitaryAmpBenchmark": {"value": 0.681965667321, "digits": 6},
+  "solitaryAmpError": {"value": "6.62e-11", "digits": 0},
+  "weldResidual": {"value": "7.63e-17", "digits": 0},
+  "precisionLadder": {
+    "header": ["Precision", "Significand bits", "Relative elevation error"],
+    "digits": [0, 0, 0],
+    "rows": [
+      ["Float32", 24, "1.14e-04"],
+      ["Float64", 53, "2.77e-13"],
+      ["Double64", 106, "1.26e-28"],
+      ["BigFloat", 256, "1.59e-33"]
+    ]
+  }
+}

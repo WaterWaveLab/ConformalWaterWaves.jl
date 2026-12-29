@@ -1,0 +1,5 @@
+precision,bits,rel_error
+Float32,24,1.143814e-04
+Float64,53,2.770428e-13
+Double64,106,1.260235e-28
+BigFloat,256,1.588006e-33

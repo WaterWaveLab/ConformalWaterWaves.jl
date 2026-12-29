@@ -1,0 +1,33 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# ConformalWaterWaves.jl
+
+> Solve exact one-dimensional periodic water waves in time-dependent conformal coordinates across deep and finite water, static and moving variable bathymetry, overhanging capillary troughs and steep gravity waves, constant vorticity, Faraday forcing, electrohydrodynamic welding, subsurface kinematics, and arbitrary-precision matrix-free tangent, adjoint, and Taylor-jet operators.
+
+Use Julia 1.10 or later with `ConformalWaterWaves`, `WaterWaveBase`, and `WaveTimeSteppers` in the active environment.
+
+```julia
+using ConformalWaterWaves
+p = ConformalEuler(length = 2π, points = 128, depth = Inf, gravity = 1.0)
+u, c, info = stokes_wave(p; steepness = 0.20)
+q0 = conserved_quantities(p, u)
+evolve!(u, p, 2π / c; rtol = 1e-10)
+q1 = conserved_quantities(p, u)
+@assert info.residual < 1e-13 && abs(q1.energy - q0.energy) / abs(q0.energy) < 1e-10
+```
+
+In the Julia REPL, open `?ConformalEuler`, `?VariableBedConformalEuler`, `?DyachenkoConformalEuler`, `?FaradayConformalEuler`, `?ElectrohydrodynamicConformalEuler`, or `?ConformalWaterWaves` for a complete overview.
+
+## Documentation
+
+- [Online documentation](https://waterwavelab.org/docs/ConformalWaterWaves/): Searchable HTML pages, plain-text Markdown twins, executable examples, and [manual.pdf](https://waterwavelab.org/docs/ConformalWaterWaves/manual.pdf).
+- [Online plain-text index](https://waterwavelab.org/docs/ConformalWaterWaves/llms.txt): Full plain-text map of all generated documentation pages.
+- [Getting started](https://raw.githubusercontent.com/WaterWaveLab/ConformalWaterWaves.jl/main/README.md): Install and run an exact Stokes wave and an overhanging Crapper capillary wave.
+- [Agent skill](https://raw.githubusercontent.com/WaterWaveLab/ConformalWaterWaves.jl/main/docs/agent/SKILL.md): Concise conventions, units, error modes, and call patterns.
+- [Interface and tests](https://raw.githubusercontent.com/WaterWaveLab/ConformalWaterWaves.jl/main/AGENTS.md): Conventions, tutorial map, and test commands.
+- [Verification](https://raw.githubusercontent.com/WaterWaveLab/ConformalWaterWaves.jl/main/VALIDATION.md): Summary of mathematical checks, 65-digit reference comparisons, and test commands.
+- [Module](https://raw.githubusercontent.com/WaterWaveLab/ConformalWaterWaves.jl/main/src/ConformalWaterWaves.jl): Module help and full public export list.
+- [Tutorial 1: Steep and overturning waves](https://raw.githubusercontent.com/WaterWaveLab/ConformalWaterWaves.jl/main/docs/examples/tut_steep_waves.jl): Linear baseline, steep Stokes speed and conservation, overhanging Crapper barrier, parametric recovery, and finite-depth checks.
+- [Tutorial 2: Static and moving bathymetry](https://raw.githubusercontent.com/WaterWaveLab/ConformalWaterWaves.jl/main/docs/examples/tut_bathymetry.jl): Flat-bed recovery, gauge invariance over a submerged mound, missing bed-rate guard, moving-bed power balance, and rigid piston pressure.
+- [Tutorial 3: Faraday and electric fields](https://raw.githubusercontent.com/WaterWaveLab/ConformalWaterWaves.jl/main/docs/examples/tut_forcing_fields.jl): Subharmonic Faraday Floquet growth, nonlinear Faraday resonance, supercritical electrohydrodynamic instability, nonlinear conformal welding, and damped energy budget.
+- [Tutorial 4: Precision and differentiable operators](https://raw.githubusercontent.com/WaterWaveLab/ConformalWaterWaves.jl/main/docs/examples/tut_precision_operators.jl): Linear seabed attenuation, steep subsurface kinematics and Dyachenko equivalence, exterior-point and spectral-tail guards, exact tangent, adjoint, and Taylor-jet operators, and multi-precision convergence.
