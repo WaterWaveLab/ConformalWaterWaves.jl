@@ -39,7 +39,7 @@ println("Act 2: Third-order speed       = ", round(sw_c_stokes3; digits = 6))
 println("Act 2: Exact Stokes speed      = ", round(sw_c_st; digits = 6))
 println("Act 2: 10-period energy drift  = ", round(sw_drift_E; sigdigits = 3))
 ##
-# Act 3: Controlled breakdown: overhanging capillary crest rejects graph elevation
+# Act 3: Controlled breakdown: overhanging capillary trough rejects graph elevation
 sw_dom_cap = PeriodicBoxDomain(2π, 256; depth = Inf, gravity = 1e-30, density = 1.0)
 sw_p_cap = ConformalEuler(sw_dom_cap; tension = 1.0, regime_check = :warn)
 sw_u_ov, sw_c_ov, sw_info_ov = crapper_wave(sw_p_cap; parameter = 0.43)

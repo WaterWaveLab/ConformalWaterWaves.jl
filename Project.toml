@@ -3,7 +3,7 @@
 name = "ConformalWaterWaves"
 uuid = "409c2684-606d-4919-8aa8-6a61e44d539b"
 authors = ["Dr. Denys Dutykh <contact@waterwavelab.org>"]
-version = "0.1.0"
+version = "0.1.1"
 license = "AGPL-3.0-only"
 
 [deps]

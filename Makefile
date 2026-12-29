@@ -23,8 +23,9 @@ measure:
 	$(JULIA) --startup-file=no --project=. docs/measure_bathymetry.jl
 	$(JULIA) --startup-file=no --project=. docs/measure_fields.jl
 	$(JULIA) --startup-file=no --project=test docs/measure_benchmarks.jl
-	$(PYTHON) -B docs/plots/draw.py
+	$(MAKE) figures
 figures:
 	$(PYTHON) -B docs/plots/draw.py
+	$(JULIA) --startup-file=no --project=. docs/plots/tutorials.jl "$(PYTHON)"
 test:
 	$(JULIA) --startup-file=no --project=test test/runtests.jl

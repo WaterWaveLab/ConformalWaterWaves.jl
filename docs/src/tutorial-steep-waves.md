@@ -13,9 +13,11 @@ Begin with a gentle periodic wave of amplitude ``10^{-4}\,\mathrm{m}`` on deep w
 
 ## Confront Airy and Stokes speeds on a steep wave
 
-Raise the steepness to ``k H_w / 2 = 0.25`` in unit-gravity deep water and compute the exact steady periodic gravity wave with [`stokes_wave`](@ref), using the conformal Petviashvili algorithm of [Clamond2018b](@cite), pp. 500 to 504 (with the corrected trough argument ``\pi/k`` documented in [app-errata](@manual)). Linear theory predicts unit speed and third-order perturbation theory of [Stokes1847](@cite) predicts ``1 + (k H_w / 2)^2 / 2 = 1.03125``, whereas the exact wave travels faster still and retains its profile and Hamiltonian energy to better than ten significant digits over ten full wave periods.
+Raise the steepness to ``k H_w / 2 = 0.25`` in unit-gravity deep water and compute the exact steady periodic gravity wave with [`stokes_wave`](@ref), using the conformal Petviashvili algorithm of [Clamond2018b](@cite), pp. 500 to 504 (with the corrected trough argument ``\pi/k`` documented in [app-errata](@manual)). Linear theory predicts unit speed and third-order perturbation theory of [Stokes1847](@cite) predicts ``1 + (k H_w / 2)^2 / 2 = 1.03125``. The computed wave travels faster still. After ten periods the maximum elevation error is below `10⁻⁸` m and the relative energy drift is below `10⁻¹⁰`.
 
 [tut_steep_waves-2](@example)
+
+[At steepness 0.25 the Stokes wave has a sharper crest than a sinusoid of the same height and wavelength. The speed deficit is the computed speed minus each prediction. Even the third-order estimate falls short by about 0.00050 m/s.](@drawing:steep_speed)
 
 See [the steady-wave conservation figure](flat-euler.md#fig-stokes_solitary) for the multi-period Hamiltonian and momentum error traces of this steep wave alongside the exact solitary-wave profile.
 
@@ -25,14 +27,20 @@ Pure deep-water capillary waves admit the exact closed-form family of [Crapper19
 
 [tut_steep_waves-3](@example)
 
+[The horizontal scale is enlarged to show the folds of the Crapper trough. On each dashed segment the horizontal position decreases as the conformal label increases. A vertical line through a fold meets the surface three times.](@drawing:trough_fold)
+
 ## Recover with parametric nodes and evolve the overhang
 
 Switch from graph elevation to the native `ParametricSurface` observer [`surface_nodes`](@ref), which returns the ordered curve ``(x(\alpha), y(\alpha))`` across the overhanging bulb with no division by ``x_{\alpha}``. Advancing the overhanging wave for one full period confirms that [`ConformalEuler`](@ref) preserves both the parametric curve and the capillary Hamiltonian energy cleanly through the multi-valued regime.
 
 [tut_steep_waves-4](@example)
 
+[The trough moves to the right at 0.8294 m/s. The dashed segments travel with it and mark negative horizontal stretch. The two axes now have the same scale.](@animation:capillary_passage)
+
 ## Verify a finite-depth steep wave before production runs
 
 Close with a steep finite-depth gravity wave in water of depth ``d = 0.6\,\mathrm{m}``. Running [`diagnostics`](@ref) verifies all four production criteria together: every length is in metres and every time in seconds, the instantaneous conformal strip depth ``D = d + \langle y\rangle`` and physical bed clearance stay strictly positive, the certified single-valuedness flag confirms whether graph sampling is safe, and the upper-third spectral tail ratio stays near machine precision.
 
 [tut_steep_waves-5](@example)
+
+The strip depth is the vertical distance between the edges of the unmapped strip. The minimum clearance measures the smallest sampled vertical gap between the physical surface and the bed. Both must stay positive.

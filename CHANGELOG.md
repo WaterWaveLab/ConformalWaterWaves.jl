@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 0.1.1
+
+- Add eight new static SVG illustrations (`steep_speed`, `trough_fold`, `mound_strip`, `bed_exchange`, `forcing_clock`, `electric_band`, `bed_filter`, and `tangent_window`) and four synchronized wave animations (`capillary_passage`, `mound_passage`, `faraday_growth`, and `tangent_modes`) as looping GIFs for the online documentation paired with three-panel static key-frame SVG montages in the Typst manual across all four tutorials (`tutorial-steep-waves`, `tutorial-bathymetry`, `tutorial-forcing-fields`, and `tutorial-precision-operators`).
+- Align the Faraday seed amplitude and growth-cycle window in the forcing tutorial prose and a trough comment in `docs/examples/tut_steep_waves.jl` with the executed script.
+
 ## 0.1.0
 
 Initial public release under `AGPL-3.0-only` (with an optional commercial licence through Eudaemonic Enterprises Inc.) of WaterWaveLab's one-dimensional time-dependent conformal-mapping exact Euler water-wave library, accompanied by a 68-page printable Typst technical manual, sixteen synchronized searchable web pages with plain-text copies, ten model catalogue entries, eight house-style figures, and four five-act assertion-checked tutorials, passing 6,989 checks across eleven verification groups on both Julia 1.10 and Julia 1.13.
